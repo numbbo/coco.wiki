@@ -1,4 +1,4 @@
-Welcome to the coco wiki! This wiki has been only recently enabled and will grow and change.
+Welcome to the coco wiki! This wiki has been only recently activated and will grow and change.
 
 Here are a few links to processed data (this may move somewhere else in future):
 
