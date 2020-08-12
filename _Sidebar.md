@@ -1,4 +1,4 @@
-[COCO Wiki Home](wiki)
+[COCO Wiki Home](https://github.com/numbbo/coco/wiki)
 
 algorithm data sets:
 
