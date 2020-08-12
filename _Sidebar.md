@@ -2,7 +2,7 @@
 
 algorithm data sets:
 
-* [bbob](algorithms-bbob)
+* [bbob](bbob-algorithm-datasets)
 * bbob-noisy
 * bbob-biobj
 * bbob-largescale
